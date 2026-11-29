@@ -227321,6 +227321,11 @@
         "order": "214.00000000000000000000"
       },
       {
+        "id": 314,
+        "value": "Mt. 5,14",
+        "order": "272.00000000000000000000"
+      },
+      {
         "id": 521,
         "value": "Mt. 24,16",
         "order": "359.00000000000000000000"
@@ -227344,6 +227349,26 @@
         "id": 1222,
         "value": "Ps. 124,2",
         "order": "927.00000000000000000000"
+      },
+      {
+        "id": 1223,
+        "value": "Ex. 3,3",
+        "order": "928.00000000000000000000"
+      },
+      {
+        "id": 1771,
+        "value": "Is. 26,18",
+        "order": "1445.00000000000000000000"
+      },
+      {
+        "id": 3899,
+        "value": "Ex. 19,20",
+        "order": "3212.00000000000000000000"
+      },
+      {
+        "id": 3900,
+        "value": "2 Cor. 11,14",
+        "order": "3213.00000000000000000000"
       }
     ],
     "work": [
@@ -227455,7 +227480,7 @@
     "bible_comm": [],
     "bibliography": null,
     "image": "",
-    "updated": "2026-11-28T14:34:42.726450Z"
+    "updated": "2026-11-28T14:37:15.742622Z"
   },
   "1736": {
     "id": 1736,
@@ -227477,6 +227502,11 @@
     ],
     "sources_used": [],
     "keywords": [
+      {
+        "id": 3,
+        "value": "Anti-Judaism",
+        "order": "3.00000000000000000000"
+      },
       {
         "id": 31,
         "value": "Discussions Roman Empire",
@@ -227522,16 +227552,16 @@
     "edition_link": "",
     "ai_bible_refs": "",
     "status": {
-      "id": 22597,
-      "value": "recorded",
-      "color": "darker-red"
+      "id": 22598,
+      "value": "edited in detail",
+      "color": "darker-orange"
     },
     "text_taken_from": [],
     "wip": null,
     "bible_comm": [],
     "bibliography": null,
     "image": "",
-    "updated": "2026-11-16T14:16:29.750410Z"
+    "updated": "2026-11-28T14:37:34.762275Z"
   },
   "1737": {
     "id": 1737,
@@ -227552,7 +227582,13 @@
       }
     ],
     "sources_used": [],
-    "keywords": [],
+    "keywords": [
+      {
+        "id": 31,
+        "value": "Discussions Roman Empire",
+        "order": "31.00000000000000000000"
+      }
+    ],
     "part_of_cluster": [
       {
         "id": 14,
@@ -227587,16 +227623,16 @@
     "edition_link": "",
     "ai_bible_refs": "",
     "status": {
-      "id": 22597,
-      "value": "recorded",
-      "color": "darker-red"
+      "id": 22598,
+      "value": "edited in detail",
+      "color": "darker-orange"
     },
     "text_taken_from": [],
     "wip": null,
     "bible_comm": [],
     "bibliography": null,
     "image": "",
-    "updated": "2026-08-19T17:19:32.175398Z"
+    "updated": "2026-11-28T14:39:50.806930Z"
   },
   "1738": {
     "id": 1738,
@@ -227608,7 +227644,13 @@
     "text_paragraph": "Fuerunt anni a diluvio usque ad Abraham, mille septuagintaduo, secundum vulgarem aeditionem, hoc est interpretum septuaginta.\n\nIn Hebraeis autem codicibus pauciores annos perhibent inveniri.\n\nLib. primo Quaest. veteris testamenti, quaest. quadragesimaquarta prope finem.\n\nA tempore primi anni Darii regis Persarum, usque ad nativitatem, et passionem Domini, et excidium Hierusalem, quod factum est per Vespasianum imperii Romani principem, impletae sunt hebdomadae septuaginta, quae sunt anni quadringenti nonaginta, qui computus per regna, et successores imperii manifestus est: quomodo etiam a Tertulliano computatum invenitur in lib. quem scripsit adversus Judaeos.\nLib. alio de civitate Dei, cap. 14.\nEx quo conditus est primus homo, minus quam sex millia annorum in sacris literis invenitur.\n\nLib. de verbis Domini. Serm. 1.\n\nNon accedunt nobis anni, sed magis decedunt.\n\nValde errant homines, quando dicunt: Puer iste adhuc minus sapit, accedent illi anni, et prudens erit.",
     "note": "",
     "explicit_contemp_ref": "",
-    "biblical_references": [],
+    "biblical_references": [
+      {
+        "id": 20,
+        "value": "Dan. 9,24",
+        "order": "20.00000000000000000000"
+      }
+    ],
     "work": [
       {
         "id": 558,
@@ -227617,7 +227659,28 @@
       }
     ],
     "sources_used": [],
-    "keywords": [],
+    "keywords": [
+      {
+        "id": 3,
+        "value": "Anti-Judaism",
+        "order": "3.00000000000000000000"
+      },
+      {
+        "id": 60,
+        "value": "70 weeks (septuaginta hebdomades)",
+        "order": "60.00000000000000000000"
+      },
+      {
+        "id": 62,
+        "value": "Computistic concerns",
+        "order": "62.00000000000000000000"
+      },
+      {
+        "id": 219,
+        "value": "Old Testament story",
+        "order": "102.00000000000000000000"
+      }
+    ],
     "part_of_cluster": [
       {
         "id": 48,
@@ -227652,16 +227715,22 @@
     "edition_link": "",
     "ai_bible_refs": "",
     "status": {
-      "id": 22597,
-      "value": "recorded",
-      "color": "darker-red"
+      "id": 22598,
+      "value": "edited in detail",
+      "color": "darker-orange"
     },
-    "text_taken_from": [],
+    "text_taken_from": [
+      {
+        "id": 12,
+        "value": "Other edition",
+        "order": "11.00000000000000000000"
+      }
+    ],
     "wip": null,
     "bible_comm": [],
     "bibliography": null,
     "image": "",
-    "updated": "2026-05-11T12:09:27.036413Z"
+    "updated": "2026-11-28T14:42:35.946743Z"
   },
   "1739": {
     "id": 1739,
@@ -227670,10 +227739,21 @@
     "jad_id": "jad_occurrence__1739",
     "language": null,
     "position_in_work": "Sermo 10",
-    "text_paragraph": "Tanta quippe est in quibusdam civitatibus, seu terris vel nationibus horribilitas, abominabilitas ac petulantia peccatorum sceleratorum, ut cohabitationem eorum abominentur et horreant et fugiant etiam ipsi angeli Dei.\n\nNec mirum, cum et ipse Creator benedictus, Ezech. 22 cap., 26, dixerit: Coinquinabar in medio eorum.\n\nAdmirabile verbum, et omni stupore dignum! Coinquinabar, inquit, non quod ulla inquinationis via sit inquinamentis ad ipsum Deum, sed quoniam abstulit se ab eis, ac separavit et longe fecit, quemadmodum facere consueverunt coinquinari timentes.\n\nFugiunt etiam beati angeli a sordibus et sordidatis.\n\nEt adiuvatur iste sermo ex eo, quod accidit in civitate Ierusalem imminente excidio eius, quod factum est per imperatores romanos, Titum et Vespasianum.\nAudita namque fuit vox angelorum sanctorum qui dicebant: Transeamus ab istis sordibus.\nQuo sermone evidentius ostenderunt, sordes illas indignas fuisse contubernio et habitatione illorum.\n\nSimilis vox audita est in quadam domo religiosa, imminente dissipatione ipsius.\n\nAudita, inquam, fuit ex persona beatae Virginis, quae patrona erat domus illius, cum aedificata esset in honore nominis eius.\n\nSubsecuta autem dissipatio clarius patefecit beatam Virginem, iuxta verbum quod auditum fuerat, recessisse a domo illa, eidem que consuetum patrocinium subtraxisse.",
+    "text_paragraph": "Nec insuper mirum est, si in terra fragilis perversi socius perversus efficitur, cum et in caelo perversa societas perversi satanae perversam fecerit tertiam partem stellarum, id est angelorum caeli. Unde Apoc. 12 cap., 4, mystice scriptum est, quod draco, id est satanas, cauda sua, id est circumventiva malitia sua, trahebat tertiam partem stellarum et misit eas in terram. Prima pars fuit, quae divinae voluntati adhaesit; secunda, quae vacillavit sed tandem Deo coniuncta est; tertia vero, quae ex seductione Luciferi perversi socii a Deo perversa fuit. Et misit eas in terram, quia iam Creatorem contemplari non possunt, sed ad solam creaturam considerandam prolapsi sunt. - Tanta quippe est in quibusdam civitatibus, seu terris vel nationibus horribilitas, abominabilitas ac petulantia peccatorum sceleratorum, ut cohabitationem eorum abominentur et horreant et fugiant etiam ipsi angeli Dei.\n\nNec mirum, cum et ipse Creator benedictus, Ezech. 22 cap., 26, dixerit: Coinquinabar in medio eorum.\n\nAdmirabile verbum, et omni stupore dignum! Coinquinabar, inquit, non quod ulla inquinationis via sit inquinamentis ad ipsum Deum, sed quoniam abstulit se ab eis, ac separavit et longe fecit, quemadmodum facere consueverunt coinquinari timentes.\n\nFugiunt etiam beati angeli a sordibus et sordidatis.\n\nEt adiuvatur iste sermo ex eo, quod accidit in civitate Ierusalem imminente excidio eius, quod factum est per imperatores romanos, Titum et Vespasianum.\nAudita namque fuit vox angelorum sanctorum qui dicebant: Transeamus ab istis sordibus.\nQuo sermone evidentius ostenderunt, sordes illas indignas fuisse contubernio et habitatione illorum.\n\nSimilis vox audita est in quadam domo religiosa, imminente dissipatione ipsius.\n\nAudita, inquam, fuit ex persona beatae Virginis, quae patrona erat domus illius, cum aedificata esset in honore nominis eius.\n\nSubsecuta autem dissipatio clarius patefecit beatam Virginem, iuxta verbum quod auditum fuerat, recessisse a domo illa, eidem que consuetum patrocinium subtraxisse.",
     "note": "",
     "explicit_contemp_ref": "",
-    "biblical_references": [],
+    "biblical_references": [
+      {
+        "id": 3901,
+        "value": "Ez. 22,26",
+        "order": "3214.00000000000000000000"
+      },
+      {
+        "id": 3902,
+        "value": "Rev. 12,4",
+        "order": "3215.00000000000000000000"
+      }
+    ],
     "work": [
       {
         "id": 301,
@@ -227687,6 +227767,21 @@
         "id": 5,
         "value": "Preaching",
         "order": "5.00000000000000000000"
+      },
+      {
+        "id": 6,
+        "value": "Apocalypticism",
+        "order": "6.00000000000000000000"
+      },
+      {
+        "id": 61,
+        "value": "Devilish forces",
+        "order": "61.00000000000000000000"
+      },
+      {
+        "id": 215,
+        "value": "Anticipating signs",
+        "order": "98.00000000000000000000"
       }
     ],
     "part_of_cluster": [
@@ -227729,16 +227824,22 @@
     "edition_link": "",
     "ai_bible_refs": "Ezekiel 22:26",
     "status": {
-      "id": 22597,
-      "value": "recorded",
-      "color": "darker-red"
+      "id": 22598,
+      "value": "edited in detail",
+      "color": "darker-orange"
     },
-    "text_taken_from": [],
+    "text_taken_from": [
+      {
+        "id": 12,
+        "value": "Other edition",
+        "order": "11.00000000000000000000"
+      }
+    ],
     "wip": null,
     "bible_comm": [],
     "bibliography": null,
     "image": "",
-    "updated": "2026-05-11T12:09:28.208990Z"
+    "updated": "2026-11-28T14:48:46.165379Z"
   },
   "1740": {
     "id": 1740,
@@ -227750,7 +227851,33 @@
     "text_paragraph": "Nec tamen intelligamus in ista Christi allocutione illas dumtaxat mulieres intelligi, sed magis etiam viros quorum funestis clamoribus mors Christo irrogata cognoscitur et quorum neglectu non fuit iniustitia propulsata.\n\nNec tamen odio Christus agebatur in eos, ut illos ferire vellet.\n\nMagis autem id agebat, ut tam crimen horrendum poenitudine cum lacrimis lavaretur, ne inveniret quos haberet ulcisci.\nHaec quidem sententia derivatur ad quoscumque alios peccatores Deum quomodolibet offendentes, qui super semetipsos inconsolabilem dolorem deberent inducere atque maxillas et ora lacrimarum rivulis irrigare, ut nulla eis esset consolatio super terram, donec indulgentiae atque remissionis peccatorum astipulatio haberetur. - Quod autem adiecit: et super filios vestros, ad futuram ferebatur poenam, ad confirmationem illius imprecationis quam sibi exquisierat coram Pilato, populus Iudaeorum, dicens: Sanguis eius super nos et super filios nostros.\n\nSi Christi litteram tantum conspiciamus, forte hoc ideo dicebat, quia Ierusalem tradenda erat exitio principibus Romanorum.\nRationem autem retorquendae lamentationis et fletus in se ipse Salvator adiecit, dicens: Quoniam ecce venient dies, in quibus dicent: Beatae steriles, et ventres qui non genuerunt, et ubera quae non lactaverunt\"; tempore nempe tribulationum venientium felix est unusquisque, comparative loquendo, qui nec filium, nec filiam, nec aliquem sibi propinquum habet, ut per eum dupliciter puniatur, cuius, si solitarius fuerit, miseria solummodo simplex erit.\nHaec de temporalibus malis intelligenda sunt; quae quidam referre conantur, sicut dictum est, ad tempus quo Ierusalem a Romanis eversa est.\nMox autem de aeternis malis, quae peccatoribus imminent in futuro, subiungit, dicens: Tunc incipient dicere montibus: Cadite super nos, et collibus: Operite nos.\n\nApparente nempe iudicio Dei, quod peccatoribus terribiliter imminebit, vellet unusquisque peccator tunc praesidium, nedum ipsius Christi, verum etiam uniuscuiusque vel minimi iustorum, quos in hoc mundo oderunt, meruisse, ut per eorum merita tunc valerent a facie terribilis irae Dei latere.\n\nNecnon ad litteram etiam intelligi potest; nam tempore iudicii omnes peccatores potius vellent a montibus et collibus operiri, quam detrudi aeternaliter in infernum.\n\n\"Possunt etiam per has mulieres Christum sequentes, quas pie Salvator alloquitur, ab illo tempore usque ad saecula futura praedicatores intelligi, quibus typice suadetur ut ipsi seipsos flendo deplorent, mittentes semina regni Dei, et alios fletum doceant et lamentum super patratis sceleribus, magis quam super Domini passione.\n\nQuam deplorasse, sceleribus non correctis, emissis lacrimis et singultibus super eis, fletus est infantium et muliercularum plangentium ad fabulas poetarum, aut cum audiunt recitari epitaphia varie seu strenue mortuorum.",
     "note": "",
     "explicit_contemp_ref": "",
-    "biblical_references": [],
+    "biblical_references": [
+      {
+        "id": 32,
+        "value": "Mt. 27,25",
+        "order": "31.00000000000000000000"
+      },
+      {
+        "id": 350,
+        "value": "Lk. 23,29",
+        "order": "284.00000000000000000000"
+      },
+      {
+        "id": 463,
+        "value": "Lk. 23,28",
+        "order": "319.00000000000000000000"
+      },
+      {
+        "id": 892,
+        "value": "Lk. 23,30",
+        "order": "680.00000000000000000000"
+      },
+      {
+        "id": 1670,
+        "value": "Rev. 6,16",
+        "order": "1371.00000000000000000000"
+      }
+    ],
     "work": [
       {
         "id": 301,
@@ -227761,9 +227888,29 @@
     "sources_used": [],
     "keywords": [
       {
+        "id": 3,
+        "value": "Anti-Judaism",
+        "order": "3.00000000000000000000"
+      },
+      {
         "id": 5,
         "value": "Preaching",
         "order": "5.00000000000000000000"
+      },
+      {
+        "id": 6,
+        "value": "Apocalypticism",
+        "order": "6.00000000000000000000"
+      },
+      {
+        "id": 15,
+        "value": "Vengeance",
+        "order": "15.00000000000000000000"
+      },
+      {
+        "id": 214,
+        "value": "God's rage",
+        "order": "97.00000000000000000000"
       }
     ],
     "part_of_cluster": [
@@ -227806,16 +227953,22 @@
     "edition_link": "",
     "ai_bible_refs": "Luke 23:29; Matthew 27:25; Luke 23:30",
     "status": {
-      "id": 22597,
-      "value": "recorded",
-      "color": "darker-red"
+      "id": 22598,
+      "value": "edited in detail",
+      "color": "darker-orange"
     },
-    "text_taken_from": [],
+    "text_taken_from": [
+      {
+        "id": 12,
+        "value": "Other edition",
+        "order": "11.00000000000000000000"
+      }
+    ],
     "wip": null,
     "bible_comm": [],
     "bibliography": null,
     "image": "",
-    "updated": "2026-08-19T17:19:42.888968Z"
+    "updated": "2026-11-28T14:51:34.431822Z"
   },
   "1741": {
     "id": 1741,
@@ -227832,6 +227985,36 @@
         "id": 3,
         "value": "Lk. 19,43",
         "order": "3.00000000000000000000"
+      },
+      {
+        "id": 4,
+        "value": "Lk. 19,44",
+        "order": "4.00000000000000000000"
+      },
+      {
+        "id": 33,
+        "value": "Lk. 21,6",
+        "order": "32.00000000000000000000"
+      },
+      {
+        "id": 74,
+        "value": "Mt. 24,2",
+        "order": "73.00000000000000000000"
+      },
+      {
+        "id": 1204,
+        "value": "Phil. 3,19",
+        "order": "909.00000000000000000000"
+      },
+      {
+        "id": 3903,
+        "value": "Phil. 3,18",
+        "order": "3216.00000000000000000000"
+      },
+      {
+        "id": 3904,
+        "value": "Ps. 118,136",
+        "order": "3217.00000000000000000000"
       }
     ],
     "work": [
@@ -227844,9 +228027,19 @@
     "sources_used": [],
     "keywords": [
       {
+        "id": 1,
+        "value": "Crusading",
+        "order": "1.00000000000000000000"
+      },
+      {
         "id": 5,
         "value": "Preaching",
         "order": "5.00000000000000000000"
+      },
+      {
+        "id": 30,
+        "value": "Vision of violence or extinction",
+        "order": "30.00000000000000000000"
       }
     ],
     "part_of_cluster": [
@@ -227883,21 +228076,27 @@
     "edition_link": "",
     "ai_bible_refs": "Philippians 3:18-19; Tobit 2:11",
     "status": {
-      "id": 22597,
-      "value": "recorded",
-      "color": "darker-red"
+      "id": 22598,
+      "value": "edited in detail",
+      "color": "darker-orange"
     },
-    "text_taken_from": [],
+    "text_taken_from": [
+      {
+        "id": 12,
+        "value": "Other edition",
+        "order": "11.00000000000000000000"
+      }
+    ],
     "wip": null,
     "bible_comm": [],
     "bibliography": null,
     "image": "",
-    "updated": "2026-09-01T16:04:37.238495Z"
+    "updated": "2026-11-28T14:57:41.932056Z"
   },
   "1742": {
     "id": 1742,
     "order": "1586.00000000000000000000",
-    "passage": "Nam magnum bellum Titus habuit in templo post captam Jerusalem",
+    "passage": "nam magnum bellum Titus habuit in templo post captam Jerusalem",
     "jad_id": "jad_occurrence__1742",
     "language": null,
     "position_in_work": "Ch47",
@@ -227906,9 +228105,34 @@
     "explicit_contemp_ref": "",
     "biblical_references": [
       {
+        "id": 102,
+        "value": "Mt. 21,12",
+        "order": "101.00000000000000000000"
+      },
+      {
+        "id": 1095,
+        "value": "Mt. 21,9",
+        "order": "800.00000000000000000000"
+      },
+      {
         "id": 1353,
         "value": "Lk. 19,40",
         "order": "1054.00000000000000000000"
+      },
+      {
+        "id": 3905,
+        "value": "Mt. 21,14",
+        "order": "3218.00000000000000000000"
+      },
+      {
+        "id": 3906,
+        "value": "Ps. 137,6",
+        "order": "3219.00000000000000000000"
+      },
+      {
+        "id": 3907,
+        "value": "Mt. 21,23",
+        "order": "3220.00000000000000000000"
       }
     ],
     "work": [
@@ -227920,6 +228144,16 @@
     ],
     "sources_used": [],
     "keywords": [
+      {
+        "id": 3,
+        "value": "Anti-Judaism",
+        "order": "3.00000000000000000000"
+      },
+      {
+        "id": 12,
+        "value": "Christ cleansing Temple",
+        "order": "12.00000000000000000000"
+      },
       {
         "id": 23,
         "value": "Temple",
@@ -227960,9 +228194,9 @@
     "edition_link": "",
     "ai_bible_refs": "Psalm 8:2; Luke 19:40; Matthew 21:15; Psalm 138:6; Matthew 21:14; Psalm 118:26",
     "status": {
-      "id": 22597,
-      "value": "recorded",
-      "color": "darker-red"
+      "id": 22598,
+      "value": "edited in detail",
+      "color": "darker-orange"
     },
     "text_taken_from": [
       {
@@ -227981,7 +228215,7 @@
     ],
     "bibliography": null,
     "image": "",
-    "updated": "2026-11-28T11:58:06.427571Z"
+    "updated": "2026-11-28T15:03:01.224730Z"
   },
   "1743": {
     "id": 1743,
