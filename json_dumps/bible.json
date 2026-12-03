@@ -2466,73 +2466,441 @@
   "478": {
     "id": 478,
     "order": "310.00000000000000000000",
-    "Name": " ",
-    "bible_work": "",
-    "book": null,
+    "Name": "2 Macc. 8",
+    "bible_work": "2 Macc.",
+    "book": "8",
     "jad_id": "jad_bible__478"
   },
   "503": {
     "id": 503,
     "order": "311.00000000000000000000",
-    "Name": " ",
-    "bible_work": "",
-    "book": null,
+    "Name": "Ex. 7",
+    "bible_work": "Ex.",
+    "book": "7",
     "jad_id": "jad_bible__503"
   },
   "504": {
     "id": 504,
     "order": "312.00000000000000000000",
-    "Name": " ",
-    "bible_work": "",
-    "book": null,
+    "Name": "2 Reg. 23",
+    "bible_work": "2 Reg.",
+    "book": "23",
     "jad_id": "jad_bible__504"
   },
   "505": {
     "id": 505,
     "order": "313.00000000000000000000",
-    "Name": " ",
-    "bible_work": "",
-    "book": null,
+    "Name": "2 Chr. 15",
+    "bible_work": "2 Chr.",
+    "book": "15",
     "jad_id": "jad_bible__505"
   },
   "506": {
     "id": 506,
     "order": "314.00000000000000000000",
-    "Name": " ",
-    "bible_work": "",
-    "book": null,
+    "Name": "1 Esdr. 2",
+    "bible_work": "1 Esdr.",
+    "book": "2",
     "jad_id": "jad_bible__506"
   },
   "507": {
     "id": 507,
     "order": "315.00000000000000000000",
-    "Name": " ",
-    "bible_work": "",
-    "book": null,
+    "Name": "Bar. 1",
+    "bible_work": "Bar.",
+    "book": "1",
     "jad_id": "jad_bible__507"
   },
   "508": {
     "id": 508,
     "order": "316.00000000000000000000",
-    "Name": " ",
-    "bible_work": "",
-    "book": null,
+    "Name": "Lk. 1",
+    "bible_work": "Lk.",
+    "book": "1",
     "jad_id": "jad_bible__508"
   },
   "509": {
     "id": 509,
     "order": "317.00000000000000000000",
-    "Name": " ",
-    "bible_work": "",
-    "book": null,
+    "Name": "Gen. 15",
+    "bible_work": "Gen.",
+    "book": "15",
     "jad_id": "jad_bible__509"
   },
   "510": {
     "id": 510,
     "order": "318.00000000000000000000",
+    "Name": "Gen. 18",
+    "bible_work": "Gen.",
+    "book": "18",
+    "jad_id": "jad_bible__510"
+  },
+  "511": {
+    "id": 511,
+    "order": "319.00000000000000000000",
+    "Name": "1 Reg. 2",
+    "bible_work": "1 Reg.",
+    "book": "2",
+    "jad_id": "jad_bible__511"
+  },
+  "512": {
+    "id": 512,
+    "order": "320.00000000000000000000",
+    "Name": "1 Reg. 24",
+    "bible_work": "1 Reg.",
+    "book": "24",
+    "jad_id": "jad_bible__512"
+  },
+  "513": {
+    "id": 513,
+    "order": "321.00000000000000000000",
+    "Name": "1 Reg. 26",
+    "bible_work": "1 Reg.",
+    "book": "26",
+    "jad_id": "jad_bible__513"
+  },
+  "514": {
+    "id": 514,
+    "order": "322.00000000000000000000",
+    "Name": "2 Reg. 5",
+    "bible_work": "2 Reg.",
+    "book": "5",
+    "jad_id": "jad_bible__514"
+  },
+  "515": {
+    "id": 515,
+    "order": "323.00000000000000000000",
+    "Name": "2 Reg. 12",
+    "bible_work": "2 Reg.",
+    "book": "12",
+    "jad_id": "jad_bible__515"
+  },
+  "516": {
+    "id": 516,
+    "order": "324.00000000000000000000",
+    "Name": "2 Reg. 22",
+    "bible_work": "2 Reg.",
+    "book": "22",
+    "jad_id": "jad_bible__516"
+  },
+  "517": {
+    "id": 517,
+    "order": "325.00000000000000000000",
+    "Name": "4 Reg. 9",
+    "bible_work": "4 Reg.",
+    "book": "9",
+    "jad_id": "jad_bible__517"
+  },
+  "518": {
+    "id": 518,
+    "order": "326.00000000000000000000",
+    "Name": "4 Reg. 11",
+    "bible_work": "4 Reg.",
+    "book": "11",
+    "jad_id": "jad_bible__518"
+  },
+  "519": {
+    "id": 519,
+    "order": "327.00000000000000000000",
+    "Name": "2 Chr. 12",
+    "bible_work": "2 Chr.",
+    "book": "12",
+    "jad_id": "jad_bible__519"
+  },
+  "520": {
+    "id": 520,
+    "order": "328.00000000000000000000",
+    "Name": "2 Chr. 20",
+    "bible_work": "2 Chr.",
+    "book": "20",
+    "jad_id": "jad_bible__520"
+  },
+  "521": {
+    "id": 521,
+    "order": "329.00000000000000000000",
+    "Name": "2 Esdr. 2",
+    "bible_work": "2 Esdr.",
+    "book": "2",
+    "jad_id": "jad_bible__521"
+  },
+  "522": {
+    "id": 522,
+    "order": "330.00000000000000000000",
+    "Name": "2 Esdr. 4",
+    "bible_work": "2 Esdr.",
+    "book": "4",
+    "jad_id": "jad_bible__522"
+  },
+  "523": {
+    "id": 523,
+    "order": "331.00000000000000000000",
+    "Name": "Jdt. 10",
+    "bible_work": "Jdt.",
+    "book": "10",
+    "jad_id": "jad_bible__523"
+  },
+  "524": {
+    "id": 524,
+    "order": "332.00000000000000000000",
+    "Name": "Ps. 81",
+    "bible_work": "Ps.",
+    "book": "81",
+    "jad_id": "jad_bible__524"
+  },
+  "525": {
+    "id": 525,
+    "order": "333.00000000000000000000",
+    "Name": "Ps. 106",
+    "bible_work": "Ps.",
+    "book": "106",
+    "jad_id": "jad_bible__525"
+  },
+  "526": {
+    "id": 526,
+    "order": "334.00000000000000000000",
+    "Name": "Ps. 123",
+    "bible_work": "Ps.",
+    "book": "123",
+    "jad_id": "jad_bible__526"
+  },
+  "527": {
+    "id": 527,
+    "order": "335.00000000000000000000",
+    "Name": "Ps. 124",
+    "bible_work": "Ps.",
+    "book": "124",
+    "jad_id": "jad_bible__527"
+  },
+  "528": {
+    "id": 528,
+    "order": "336.00000000000000000000",
+    "Name": "Ps. 147",
+    "bible_work": "Ps.",
+    "book": "147",
+    "jad_id": "jad_bible__528"
+  },
+  "529": {
+    "id": 529,
+    "order": "337.00000000000000000000",
+    "Name": "Cant. 6",
+    "bible_work": "Cant.",
+    "book": "6",
+    "jad_id": "jad_bible__529"
+  },
+  "530": {
+    "id": 530,
+    "order": "338.00000000000000000000",
+    "Name": "Sir. 4",
+    "bible_work": "Sir.",
+    "book": "4",
+    "jad_id": "jad_bible__530"
+  },
+  "531": {
+    "id": 531,
+    "order": "339.00000000000000000000",
+    "Name": "Jer. 3",
+    "bible_work": "Jer.",
+    "book": "3",
+    "jad_id": "jad_bible__531"
+  },
+  "532": {
+    "id": 532,
+    "order": "340.00000000000000000000",
+    "Name": "Jer. 34",
+    "bible_work": "Jer.",
+    "book": "34",
+    "jad_id": "jad_bible__532"
+  },
+  "533": {
+    "id": 533,
+    "order": "341.00000000000000000000",
+    "Name": "Jer. 51",
+    "bible_work": "Jer.",
+    "book": "51",
+    "jad_id": "jad_bible__533"
+  },
+  "534": {
+    "id": 534,
+    "order": "342.00000000000000000000",
+    "Name": "Bar. 2",
+    "bible_work": "Bar.",
+    "book": "2",
+    "jad_id": "jad_bible__534"
+  },
+  "535": {
+    "id": 535,
+    "order": "343.00000000000000000000",
+    "Name": "Hos. 5",
+    "bible_work": "Hos.",
+    "book": "5",
+    "jad_id": "jad_bible__535"
+  },
+  "536": {
+    "id": 536,
+    "order": "344.00000000000000000000",
+    "Name": "Hos. 8",
+    "bible_work": "Hos.",
+    "book": "8",
+    "jad_id": "jad_bible__536"
+  },
+  "537": {
+    "id": 537,
+    "order": "345.00000000000000000000",
+    "Name": "Amos 9",
+    "bible_work": "Amos",
+    "book": "9",
+    "jad_id": "jad_bible__537"
+  },
+  "538": {
+    "id": 538,
+    "order": "346.00000000000000000000",
+    "Name": "Hag. 2",
+    "bible_work": "Hag.",
+    "book": "2",
+    "jad_id": "jad_bible__538"
+  },
+  "539": {
+    "id": 539,
+    "order": "347.00000000000000000000",
+    "Name": "Lk. 7",
+    "bible_work": "Lk.",
+    "book": "7",
+    "jad_id": "jad_bible__539"
+  },
+  "540": {
+    "id": 540,
+    "order": "348.00000000000000000000",
+    "Name": "John 4",
+    "bible_work": "John",
+    "book": "4",
+    "jad_id": "jad_bible__540"
+  },
+  "541": {
+    "id": 541,
+    "order": "349.00000000000000000000",
+    "Name": "John 18",
+    "bible_work": "John",
+    "book": "18",
+    "jad_id": "jad_bible__541"
+  },
+  "542": {
+    "id": 542,
+    "order": "350.00000000000000000000",
+    "Name": "Rom. 10",
+    "bible_work": "Rom.",
+    "book": "10",
+    "jad_id": "jad_bible__542"
+  },
+  "543": {
+    "id": 543,
+    "order": "351.00000000000000000000",
+    "Name": "1 Cor. 2",
+    "bible_work": "1 Cor.",
+    "book": "2",
+    "jad_id": "jad_bible__543"
+  },
+  "544": {
+    "id": 544,
+    "order": "352.00000000000000000000",
+    "Name": "Acts 1",
+    "bible_work": "Acts",
+    "book": "1",
+    "jad_id": "jad_bible__544"
+  },
+  "545": {
+    "id": 545,
+    "order": "353.00000000000000000000",
+    "Name": "Acts 26",
+    "bible_work": "Acts",
+    "book": "26",
+    "jad_id": "jad_bible__545"
+  },
+  "546": {
+    "id": 546,
+    "order": "354.00000000000000000000",
+    "Name": "Ez. 34",
+    "bible_work": "Ez.",
+    "book": "34",
+    "jad_id": "jad_bible__546"
+  },
+  "547": {
+    "id": 547,
+    "order": "355.00000000000000000000",
+    "Name": "Gen. 40",
+    "bible_work": "Gen.",
+    "book": "40",
+    "jad_id": "jad_bible__547"
+  },
+  "548": {
+    "id": 548,
+    "order": "356.00000000000000000000",
     "Name": " ",
     "bible_work": "",
     "book": null,
-    "jad_id": "jad_bible__510"
+    "jad_id": "jad_bible__548"
+  },
+  "549": {
+    "id": 549,
+    "order": "357.00000000000000000000",
+    "Name": " ",
+    "bible_work": "",
+    "book": null,
+    "jad_id": "jad_bible__549"
+  },
+  "550": {
+    "id": 550,
+    "order": "358.00000000000000000000",
+    "Name": " ",
+    "bible_work": "",
+    "book": null,
+    "jad_id": "jad_bible__550"
+  },
+  "551": {
+    "id": 551,
+    "order": "359.00000000000000000000",
+    "Name": " ",
+    "bible_work": "",
+    "book": null,
+    "jad_id": "jad_bible__551"
+  },
+  "552": {
+    "id": 552,
+    "order": "360.00000000000000000000",
+    "Name": " ",
+    "bible_work": "",
+    "book": null,
+    "jad_id": "jad_bible__552"
+  },
+  "553": {
+    "id": 553,
+    "order": "361.00000000000000000000",
+    "Name": " ",
+    "bible_work": "",
+    "book": null,
+    "jad_id": "jad_bible__553"
+  },
+  "554": {
+    "id": 554,
+    "order": "362.00000000000000000000",
+    "Name": " ",
+    "bible_work": "",
+    "book": null,
+    "jad_id": "jad_bible__554"
+  },
+  "555": {
+    "id": 555,
+    "order": "363.00000000000000000000",
+    "Name": " ",
+    "bible_work": "",
+    "book": null,
+    "jad_id": "jad_bible__555"
+  },
+  "556": {
+    "id": 556,
+    "order": "364.00000000000000000000",
+    "Name": " ",
+    "bible_work": "",
+    "book": null,
+    "jad_id": "jad_bible__556"
   }
 }
