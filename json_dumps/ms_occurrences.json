@@ -2173,7 +2173,7 @@
     "occurrence": [
       {
         "id": 287,
-        "value": "Ut appropinquavit etc, dominus cum laudibus occurrentium intrans civitatem previdens eam in ultionem sanguinis sui funditus evertendam",
+        "value": "ut appropinquavit etc, dominus cum laudibus occurrentium intrans civitatem previdens eam in ultionem sanguinis sui funditus evertendam",
         "order": "281.00000000000000000000"
       }
     ],
@@ -2225,7 +2225,7 @@
         "order": "15.00000000000000000000"
       }
     ],
-    "position_in_ms": "208r-v",
+    "position_in_ms": "208r",
     "main_ms": true,
     "facsimile_position": "https://gallica.bnf.fr/ark:/12148/btv1b10036602t/f211.item",
     "created_by": {
@@ -2237,14 +2237,14 @@
       "id": 85,
       "name": "amarx"
     },
-    "last_modified_on": "2025-08-23",
+    "last_modified_on": "2026-12-16",
     "ms_locus": [
       {
         "ids": {
           "database_table_3496": 15,
           "database_table_3497": 2
         },
-        "value": "BNF, Latin 620, f. 208r-v"
+        "value": "BNF, Latin 620, f. 208r"
       }
     ]
   },
@@ -2255,7 +2255,7 @@
     "occurrence": [
       {
         "id": 289,
-        "value": "Et missis exercitibus inter litteris exponere de captivitate facta per romanos",
+        "value": "et missis exercitibus inter litteris exponere de captivitate facta per romanos",
         "order": "282.00000000000000000000"
       }
     ],
@@ -2460,7 +2460,7 @@
     "occurrence": [
       {
         "id": 293,
-        "value": "Videns Ihesus civitatem. A Tyto et Vaspasiano pro sceleribus suis non multum post destruendam, flevit super illam",
+        "value": "videns Ihesus civitatem Iherusalem, a Tito et Vaspasiano pro sceleribus suis, non post multum destruendam, flevit super illam",
         "order": "286.00000000000000000000"
       }
     ],
@@ -17741,7 +17741,7 @@
     "occurrence": [
       {
         "id": 2513,
-        "value": "unde et babylonis traditi sunt in captivitatem, quod quidem et post passionem intellegi potest",
+        "value": "unde et babylonis traditi sunt in captivitatem, quod quidem et post Christi passionem intellegi potest",
         "order": "2211.00000000000000000000"
       }
     ],
@@ -21595,7 +21595,7 @@
     "occurrence": [
       {
         "id": 293,
-        "value": "Videns Ihesus civitatem. A Tyto et Vaspasiano pro sceleribus suis non multum post destruendam, flevit super illam",
+        "value": "videns Ihesus civitatem Iherusalem, a Tito et Vaspasiano pro sceleribus suis, non post multum destruendam, flevit super illam",
         "order": "286.00000000000000000000"
       }
     ],
@@ -27660,11 +27660,23 @@
     "id": 968,
     "order": "671.00000000000000000000",
     "jad_id": "jad_ms_occurence__968",
-    "occurrence": [],
-    "manuscript": [],
-    "position_in_ms": "",
-    "main_ms": false,
-    "facsimile_position": "",
+    "occurrence": [
+      {
+        "id": 3040,
+        "value": "videritis Ierusalem obsessam",
+        "order": "2487.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 15,
+        "value": "BNF, Latin 620",
+        "order": "15.00000000000000000000"
+      }
+    ],
+    "position_in_ms": "208v",
+    "main_ms": true,
+    "facsimile_position": "https://gallica.bnf.fr/ark:/12148/btv1b10036602t/f212.item.zoom",
     "created_by": {
       "id": 85,
       "name": "amarx"
@@ -27674,8 +27686,16 @@
       "id": 85,
       "name": "amarx"
     },
-    "last_modified_on": "2026-10-15",
-    "ms_locus": []
+    "last_modified_on": "2026-12-16",
+    "ms_locus": [
+      {
+        "ids": {
+          "database_table_3496": 15,
+          "database_table_3497": 2
+        },
+        "value": "BNF, Latin 620, f. 208v"
+      }
+    ]
   },
   "969": {
     "id": 969,
@@ -27822,6 +27842,48 @@
       "name": "amarx"
     },
     "last_modified_on": "2026-10-15",
+    "ms_locus": []
+  },
+  "1003": {
+    "id": 1003,
+    "order": "679.00000000000000000000",
+    "jad_id": "jad_ms_occurence__1003",
+    "occurrence": [],
+    "manuscript": [],
+    "position_in_ms": "",
+    "main_ms": false,
+    "facsimile_position": "",
+    "created_by": {
+      "id": 85,
+      "name": "amarx"
+    },
+    "created_on": "2026-12-16",
+    "last_modified_by": {
+      "id": 85,
+      "name": "amarx"
+    },
+    "last_modified_on": "2026-12-16",
+    "ms_locus": []
+  },
+  "1004": {
+    "id": 1004,
+    "order": "680.00000000000000000000",
+    "jad_id": "jad_ms_occurence__1004",
+    "occurrence": [],
+    "manuscript": [],
+    "position_in_ms": "",
+    "main_ms": false,
+    "facsimile_position": "",
+    "created_by": {
+      "id": 85,
+      "name": "amarx"
+    },
+    "created_on": "2026-12-16",
+    "last_modified_by": {
+      "id": 85,
+      "name": "amarx"
+    },
+    "last_modified_on": "2026-12-16",
     "ms_locus": []
   }
 }
