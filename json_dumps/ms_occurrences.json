@@ -16112,7 +16112,7 @@
         "order": "15.00000000000000000000"
       }
     ],
-    "position_in_ms": "74r",
+    "position_in_ms": "73v-74r",
     "main_ms": true,
     "facsimile_position": "https://gallica.bnf.fr/ark:/12148/btv1b10036602t/f77.item",
     "created_by": {
@@ -16124,14 +16124,14 @@
       "id": 85,
       "name": "amarx"
     },
-    "last_modified_on": "2026-04-01",
+    "last_modified_on": "2026-12-22",
     "ms_locus": [
       {
         "ids": {
           "database_table_3496": 15,
           "database_table_3497": 2
         },
-        "value": "BNF, Latin 620, f. 74r"
+        "value": "BNF, Latin 620, f. 73v-74r"
       }
     ]
   },
@@ -27879,5 +27879,46 @@
     },
     "last_modified_on": "2026-12-16",
     "ms_locus": []
+  },
+  "1005": {
+    "id": 1005,
+    "order": "681.00000000000000000000",
+    "jad_id": "jad_ms_occurence__1005",
+    "occurrence": [
+      {
+        "id": 3103,
+        "value": "post eversionem templi",
+        "order": "2521.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 15,
+        "value": "BNF, Latin 620",
+        "order": "15.00000000000000000000"
+      }
+    ],
+    "position_in_ms": "73r",
+    "main_ms": true,
+    "facsimile_position": "https://gallica.bnf.fr/ark:/12148/btv1b10036602t/f76.item.zoom",
+    "created_by": {
+      "id": 85,
+      "name": "amarx"
+    },
+    "created_on": "2026-12-22",
+    "last_modified_by": {
+      "id": 85,
+      "name": "amarx"
+    },
+    "last_modified_on": "2026-12-22",
+    "ms_locus": [
+      {
+        "ids": {
+          "database_table_3496": 15,
+          "database_table_3497": 2
+        },
+        "value": "BNF, Latin 620, f. 73r"
+      }
+    ]
   }
 }
